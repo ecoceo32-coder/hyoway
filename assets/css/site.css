@@ -648,6 +648,36 @@ button { font: inherit; cursor: pointer; }
 .price-card--primary .price strong { color: var(--ivory); }
 .price span { font-size: 0.92rem; color: var(--muted); }
 .price-card--primary .price span { color: #CBD8D1; }
+.price-usd {
+  margin-top: 5px;
+  font-size: 0.8rem;
+  color: var(--muted);
+  letter-spacing: 0.01em;
+  line-height: 1.45;
+}
+.price-card--primary .price-usd { color: #CBD8D1; }
+.price-dual {
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.price-dual p { display: flex; align-items: baseline; gap: 7px; flex-wrap: wrap; }
+.price-dual span {
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--clay);
+  white-space: nowrap;
+}
+.price-dual strong {
+  font-family: var(--font-serif);
+  font-size: 1.42rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  color: var(--forest);
+}
 .price-desc {
   margin-top: 8px;
   font-size: 0.88rem;
