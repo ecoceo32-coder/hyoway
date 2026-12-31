@@ -4,7 +4,7 @@
 
 - 라이브: https://ecoceo32-coder.github.io/hyoway/ (GitHub Pages · `main` 브랜치 루트)
 - 운영: Global CNS · 문의: info@hyoway.com
-- 상담·사전 신청 폼: 공용 Google Apps Script 웹앱(`homepage-intake`) → `홈페이지_통합_접수_DB` 시트, `site: hyoway`
+- 상담·사전 신청 폼: 공용 Google Apps Script 웹앱(`homepage-intake`) 접수 시트, `site: hyoway`
 - 도메인 `hyoway.com` 연결 시: `CNAME` 추가·DNS·HTTPS·`info@hyoway.com` 포워딩·canonical/OG/JSON-LD URL·sitemap URL 교체
 
 ## 구조
