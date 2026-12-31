@@ -155,6 +155,12 @@ button { font: inherit; cursor: pointer; }
   text-decoration: none;
   flex-shrink: 0;
 }
+.brand-logo {
+  display: block;
+  height: 40px;
+  width: auto;
+  max-width: 100%;
+}
 .brand-mark {
   display: inline-flex;
   align-items: center;
@@ -1446,6 +1452,7 @@ button { font: inherit; cursor: pointer; }
   .site-header .nav { left: 0; right: 0; padding: 10px 22px 18px; }
   .brand-mark { width: 38px; height: 38px; font-size: 1.16rem; }
   .brand-text strong { font-size: 1.2rem; }
+  .brand-logo { height: 34px; }
 
   .hero { padding: 34px 0 30px; }
   .eyebrow { font-size: 0.82rem; padding: 7px 13px; margin-bottom: 20px; }
