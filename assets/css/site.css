@@ -1333,9 +1333,27 @@ button { font: inherit; cursor: pointer; }
   gap: 44px;
   padding-bottom: 46px;
 }
-.brand--light .brand-mark { background: var(--ivory); color: var(--forest); }
-.brand--light .brand-text strong { color: var(--ivory); }
-.brand--light .brand-text em { color: #CBB78F; }
+/* 푸터 로고: 어두운 딥그린 배경 위에서도 확정 로고 색이 그대로 살도록 아이보리 카드 배지에 올림 */
+.footer-logo-link { width: fit-content; align-items: center; gap: 13px; }
+.footer-logo-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #FAF9F5;
+  padding: 8px 14px;
+  border-radius: 10px;
+  box-shadow: 0 10px 22px -16px rgba(0, 0, 0, 0.55);
+  line-height: 0;
+}
+.footer-logo-badge img { display: block; height: 34px; width: auto; }
+.footer-logo-kr {
+  font-style: normal;
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: 1rem;
+  letter-spacing: 0.03em;
+  color: #CBB78F;
+}
 .footer-brand p { margin-top: 14px; color: #C9D6CF; font-size: 0.95rem; max-width: 420px; }
 .footer-brand .footer-operator { margin-top: 8px; color: #D8C5A2; font-weight: 600; font-size: 0.92rem; }
 .footer-links { display: flex; flex-direction: column; gap: 10px; }
@@ -1379,6 +1397,7 @@ button { font: inherit; cursor: pointer; }
   color: #9FB2A9;
 }
 .footer-legal p { margin: 0; }
+.footer-legal .footer-logo-link { margin-bottom: 16px; }
 
 /* ---------- 중간 화면 ---------- */
 @media (max-width: 1080px) {
@@ -1496,6 +1515,8 @@ button { font: inherit; cursor: pointer; }
   .footer-top { grid-template-columns: 1fr; gap: 28px; }
   .footer-contact { grid-column: span 1; flex-direction: column; align-items: flex-start; }
   .footer-bottom { flex-direction: column; gap: 6px; }
+  .footer-logo-badge { padding: 7px 12px; }
+  .footer-logo-badge img { height: 32px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
