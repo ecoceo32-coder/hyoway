@@ -26,7 +26,12 @@
   .doc-box ul { list-style: disc; padding-left: 22px; display: flex; flex-direction: column; gap: 6px; margin-top: 8px; }
   .doc-box a { color: var(--sage); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
   .doc-back { display: inline-flex; margin-top: 28px; }
-  @media (max-width: 640px) { .doc-box { padding: 28px 20px; } }
+  .header-blog { margin-left: auto; color: var(--forest); text-decoration: none; font-size: 0.95rem; font-weight: 600; padding: 8px 4px; white-space: nowrap; }
+  .header-blog:hover { text-decoration: underline; text-underline-offset: 4px; }
+  .footer-legal-links { margin-top: 10px; }
+  .footer-legal-links a { color: #D8C5A2; text-decoration: none; font-weight: 600; }
+  .footer-legal-links a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  @media (max-width: 640px) { .doc-box { padding: 28px 20px; } .header-blog { font-size: 0.9rem; } }
 </style>
 </head>
 <body>
@@ -35,7 +40,8 @@
     <a class="brand" href="../" aria-label="HyoWay 효웨이 처음으로">
       <img class="brand-logo" src="../assets/img/logo.png" alt="" width="725" height="213">
     </a>
-    <a class="header-cta" href="../#apply" style="margin-left:auto">상담 신청</a>
+    <a class="header-blog" href="../blog/">블로그</a>
+    <a class="header-cta" href="../#apply">상담 신청</a>
   </div>
 </header>
 
@@ -93,6 +99,7 @@
     </a>
     <p>HyoWay(효웨이) · 글로벌씨엔에스(Global CNS) 운영</p>
     <p>대표 정주필 · 사업자등록번호 211-08-02448 · 서울특별시 서초구 강남대로 365, 1709호 (서초동)</p>
+    <p class="footer-legal-links"><a href="../">홈</a> · <a href="../blog/">블로그</a> · <a href="../#pricing">서비스·요금</a></p>
     <p>© 2027 HyoWay. All rights reserved.</p>
   </div>
 </footer>

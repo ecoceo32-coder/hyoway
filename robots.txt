@@ -3,6 +3,9 @@
 
 User-agent: *
 Allow: /
+Allow: /blog/
+
+# 블로그 글 목록: https://hyoway.com/blog/ (sitemap.xml에 글 단위 URL 수록)
 
 # 검색 엔진
 User-agent: Googlebot
