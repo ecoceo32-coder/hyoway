@@ -1249,6 +1249,7 @@ button { font: inherit; cursor: pointer; }
   box-shadow: var(--shadow);
 }
 .apply-form { display: flex; flex-direction: column; gap: 18px; }
+.apply-form[hidden] { display: none; }
 .field { display: flex; flex-direction: column; gap: 7px; }
 .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 .field label, .field > .field-label {
@@ -1260,6 +1261,7 @@ button { font: inherit; cursor: pointer; }
 .opt { color: var(--muted); font-weight: 400; font-size: 0.85em; }
 .field input[type="text"],
 .field input[type="email"],
+.field input[type="tel"],
 .field select,
 .field textarea {
   width: 100%;
@@ -1340,6 +1342,31 @@ button { font: inherit; cursor: pointer; }
   font-weight: 700;
 }
 .form-success p { color: var(--muted); font-size: 0.98rem; }
+
+/* ---------- 파트너 안내 한 줄 ---------- */
+.partner-strip {
+  margin-top: 64px;
+  padding-top: 26px;
+  border-top: 1px solid rgba(34, 63, 54, 0.14);
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  text-align: center;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+.partner-strip a {
+  color: var(--forest);
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  border-bottom: 1.5px solid var(--clay);
+  padding-bottom: 2px;
+  transition: color .15s ease, border-color .15s ease;
+}
+.partner-strip a:hover { color: var(--sage); border-bottom-color: var(--sage); }
 
 /* ---------- English summary ---------- */
 .section--english {
@@ -1555,6 +1582,7 @@ button { font: inherit; cursor: pointer; }
 
   .form-card { padding: 26px 20px 22px; border-radius: 24px; }
   .field-row { grid-template-columns: 1fr; gap: 18px; }
+  .partner-strip { margin-top: 48px; padding-top: 22px; font-size: 0.9rem; }
 
   .english-list li { grid-template-columns: 1fr; gap: 2px; padding: 13px 0; }
 

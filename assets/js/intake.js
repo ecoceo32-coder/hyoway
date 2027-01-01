@@ -13,7 +13,7 @@
   var NAME_RE = /이름|성함|담당자|신청자|name/;
   var EMAIL_RE = /이메일|메일|email|e-mail/;
   var PHONE_RE = /연락처|휴대폰|전화|phone|tel/;
-  var MSG_RE = /문의|내용|요청|메모|상세|궁금|고민|message|memo|note|question/;
+  var MSG_RE = /문의|내용|요청|메모|상세|궁금|고민|자기소개|message|memo|note|question/;
 
   function clean(s) {
     return String(s == null ? "" : s).replace(/\s+/g, " ").trim();

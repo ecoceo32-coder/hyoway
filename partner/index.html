@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>파트너 신청 — HyoWay(효웨이) 케어 매니저·지역 파트너 모집</title>
+<meta name="description" content="전국 부모님 곁에서 함께할 효웨이 파트너를 모집합니다. 유연한 일정, 정식 활동비 정산, 사진 리포트 도구를 함께 드립니다. 정기 안부 확인·병원 동행·응급 현장 출동 파트너 신청.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://hyoway.com/partner/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HyoWay(효웨이)">
+<meta property="og:title" content="파트너 신청 — HyoWay(효웨이) 케어 매니저·지역 파트너 모집">
+<meta property="og:description" content="전국 부모님 곁에서 함께할 효웨이 파트너를 모집합니다. 유연한 일정, 정식 활동비 정산, 사진 리포트 도구를 함께 드립니다.">
+<meta property="og:url" content="https://hyoway.com/partner/">
+<meta property="og:image" content="https://hyoway.com/assets/img/og-image.jpg">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="파트너 신청 — HyoWay(효웨이) 케어 매니저·지역 파트너 모집">
+<meta name="twitter:description" content="전국 부모님 곁에서 함께할 효웨이 파트너를 모집합니다. 정기 안부 확인·병원 동행·응급 현장 출동.">
+<meta name="theme-color" content="#FAF7F0">
+<link rel="icon" href="../assets/img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>
+  /* ---------- 파트너 신청 페이지 ---------- */
+  .partner-hero {
+    position: relative;
+    padding: 68px 0 58px;
+    background:
+      radial-gradient(1100px 480px at 88% -12%, rgba(226, 235, 228, 0.9), transparent 62%),
+      radial-gradient(760px 420px at 0% 108%, rgba(240, 223, 210, 0.55), transparent 60%),
+      var(--ivory);
+    overflow: hidden;
+  }
+  .partner-hero-inner { max-width: 940px; }
+  .partner-hero h1 {
+    font-family: var(--font-serif);
+    font-weight: 700;
+    font-size: clamp(2rem, 4vw, 3.1rem);
+    line-height: 1.3;
+    letter-spacing: -0.025em;
+    color: var(--forest);
+    word-break: keep-all;
+  }
+  .partner-hero h1 .accent { position: relative; display: inline-block; z-index: 0; color: var(--forest); }
+  .partner-hero h1 .accent::after {
+    content: "";
+    position: absolute;
+    left: -2%; right: -2%;
+    bottom: 6%;
+    height: 30%;
+    background: rgba(190, 122, 86, 0.28);
+    border-radius: 6px;
+    z-index: -1;
+    transform: rotate(-1.2deg);
+  }
+  .partner-lead { margin-top: 24px; font-size: 1.06rem; color: var(--muted); max-width: 660px; }
+  .partner-perks {
+    margin-top: 44px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+  }
+  .partner-perk {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 26px 24px 24px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .partner-perk-icon {
+    width: 46px; height: 46px;
+    border-radius: 14px;
+    background: var(--sage-soft);
+    color: var(--forest);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+  }
+  .partner-perk-icon svg { width: 24px; height: 24px; }
+  .partner-perk strong {
+    font-family: var(--font-serif);
+    font-size: 1.14rem;
+    color: var(--forest);
+    font-weight: 700;
+  }
+  .partner-perk p { color: var(--muted); font-size: 0.93rem; line-height: 1.65; }
+
+  .partner-activity-list {
+    margin-top: 32px;
+    display: flex;
+    flex-direction: column;
+    border-top: 1px solid var(--line);
+  }
+  .partner-activity-list li {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 15px 0;
+    border-bottom: 1px solid var(--line);
+    font-size: 0.95rem;
+  }
+  .partner-activity-list strong { color: var(--forest); font-weight: 600; }
+  .partner-activity-list span { color: var(--muted); font-size: 0.92rem; }
+  .partner-contact-note { margin-top: 22px; font-size: 0.92rem; color: var(--muted); }
+  .partner-contact-note a { color: var(--sage); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+
+  .choice-group { display: flex; flex-wrap: wrap; gap: 10px; }
+  .choice { position: relative; display: inline-flex; font-weight: 500; }
+  .choice input {
+    position: absolute;
+    inset: 0;
+    width: 100%; height: 100%;
+    margin: 0;
+    opacity: 0;
+    cursor: pointer;
+  }
+  .choice span {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 11px 17px;
+    border: 1.5px solid #D8CDBB;
+    border-radius: 999px;
+    background: #FFFEFB;
+    font-size: 0.93rem;
+    font-weight: 500;
+    color: var(--ink);
+    line-height: 1.4;
+    transition: border-color .15s ease, background-color .15s ease, color .15s ease;
+  }
+  .choice span::before {
+    content: "";
+    width: 16px; height: 16px;
+    border: 1.5px solid #C4B7A2;
+    border-radius: 5px;
+    background: #FFFFFF center / 12px 12px no-repeat;
+    flex-shrink: 0;
+    transition: border-color .15s ease, background-color .15s ease;
+  }
+  .choice input:checked + span { border-color: var(--sage); background: var(--sage-soft); color: var(--forest); font-weight: 600; }
+  .choice input:checked + span::before {
+    border-color: var(--forest);
+    background-color: var(--forest);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FAF7F0' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E");
+  }
+  .choice input:focus-visible + span { outline: 2.5px solid var(--sage); outline-offset: 3px; }
+  .field-hint { font-size: 0.82rem; color: var(--muted); }
+
+  @media (max-width: 960px) {
+    .partner-hero { padding: 50px 0 46px; }
+    .partner-perks { grid-template-columns: 1fr; max-width: 560px; }
+  }
+  @media (max-width: 640px) {
+    .partner-hero { padding: 34px 0 32px; }
+    .partner-hero h1 { font-size: 1.6rem; line-height: 1.36; }
+    .partner-hero h1 br { display: none; }
+    .partner-lead { margin-top: 18px; font-size: 0.98rem; }
+    .partner-perks { margin-top: 30px; gap: 12px; }
+    .partner-perk { padding: 20px 18px 18px; }
+    .partner-perk-icon { width: 40px; height: 40px; margin-bottom: 6px; }
+    .partner-activity-list { margin-top: 24px; }
+    .choice span { padding: 10px 14px; font-size: 0.9rem; }
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://hyoway.com/partner/#webpage",
+      "url": "https://hyoway.com/partner/",
+      "name": "파트너 신청 — HyoWay(효웨이) 케어 매니저·지역 파트너 모집",
+      "description": "전국 부모님 곁에서 함께할 효웨이 파트너를 모집합니다. 유연한 일정, 정식 활동비 정산, 사진 리포트 도구를 함께 드립니다.",
+      "inLanguage": "ko-KR",
+      "isPartOf": { "@id": "https://hyoway.com/#website" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://hyoway.com/" },
+        { "@type": "ListItem", "position": 2, "name": "파트너 신청", "item": "https://hyoway.com/partner/" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="brand" href="../" aria-label="HyoWay 효웨이 처음으로">
+      <img class="brand-logo" src="../assets/img/logo.png" alt="" width="725" height="213">
+    </a>
+    <nav class="nav" id="primaryNav" aria-label="주요 메뉴">
+      <a href="../#empathy">왜 필요한가</a>
+      <a href="../#pricing">서비스·요금</a>
+      <a href="../#process">진행 방식</a>
+      <a href="../#trust">안심 원칙</a>
+      <a href="../#faq">자주 묻는 질문</a>
+      <a href="../blog/">블로그</a>
+      <a href="./" aria-current="page">파트너 신청</a>
+    </nav>
+    <a class="header-cta" href="../#apply">상담 신청</a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="메뉴 열기">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- 파트너 모집 안내 -->
+  <section class="partner-hero" aria-labelledby="partnerTitle">
+    <div class="wrap partner-hero-inner">
+      <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>HyoWay 파트너 모집</p>
+      <h1 id="partnerTitle">전국 부모님 곁에서 함께할<br><span class="accent">효웨이 파트너</span>를 모집합니다</h1>
+      <p class="partner-lead">효웨이는 해외에 계신 자녀가 결제하고, 한국에 계신 부모님이 돌봄을 받는 월 구독 케어 서비스입니다. 부모님 곁에서 안부를 확인하고 병원 동행을 함께해 주실 파트너를 기다립니다.</p>
+      <ul class="partner-perks" aria-label="파트너 활동 안내">
+        <li class="partner-perk">
+          <span class="partner-perk-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>
+          </span>
+          <strong>유연한 일정</strong>
+          <p>가능한 날과 시간대에 맞춰 활동 일정을 함께 조율합니다.</p>
+        </li>
+        <li class="partner-perk">
+          <span class="partner-perk-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18M16 14.5h2"/></svg>
+          </span>
+          <strong>정식 활동비 정산</strong>
+          <p>활동을 마치면 정해진 절차에 따라 활동비를 정산해 드립니다.</p>
+        </li>
+        <li class="partner-perk">
+          <span class="partner-perk-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.5-2h7L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1Z"/><circle cx="12" cy="13.5" r="3.2"/></svg>
+          </span>
+          <strong>사진 리포트 도구 제공</strong>
+          <p>현장에서 바로 기록할 수 있는 사진 리포트 도구를 함께 드립니다.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 파트너 신청 폼 -->
+  <section class="section section--cream section--partner-form" id="partner" aria-labelledby="partnerFormTitle">
+    <div class="wrap apply-grid">
+      <div class="apply-copy">
+        <p class="kicker">파트너 신청</p>
+        <h2 id="partnerFormTitle">함께해 주실 분의<br>이야기를 들려주세요</h2>
+        <p class="section-lead">아래 내용을 남겨 주시면 담당자가 확인한 뒤 남겨 주신 이메일로 답장을 드립니다.</p>
+        <ul class="partner-activity-list" aria-label="파트너 활동 분야">
+          <li><strong>정기 안부 확인</strong><span>정해진 일정에 전화로 부모님의 안부와 컨디션을 확인합니다.</span></li>
+          <li><strong>병원 동행 · 반일·종일</strong><span>진료 시간에 맞춰 병원에 함께 가고 접수·수납·약 수령을 돕습니다.</span></li>
+          <li><strong>응급 현장 출동</strong><span>갑작스러운 상황이 생겼을 때 가장 먼저 현장으로 달려갑니다.</span></li>
+        </ul>
+        <p class="partner-contact-note">문의: <a href="mailto:info@hyoway.com">info@hyoway.com</a></p>
+      </div>
+      <div class="form-card">
+        <form id="partnerForm" class="apply-form" novalidate>
+          <input type="hidden" name="source" value="hyoway" aria-label="접수 경로">
+          <div class="field-row">
+            <div class="field">
+              <label for="p-name">성함 <span class="req" aria-hidden="true">*</span></label>
+              <input id="p-name" name="name" type="text" autocomplete="name" required placeholder="성함을 적어 주세요">
+            </div>
+            <div class="field">
+              <label for="p-org">기관명 <span class="opt">(선택)</span></label>
+              <input id="p-org" name="organization" type="text" autocomplete="organization" placeholder="소속 기관·단체가 있다면 적어 주세요">
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="p-sido">활동 가능 지역 (시·도) <span class="req" aria-hidden="true">*</span></label>
+              <select id="p-sido" name="region_sido" required>
+                <option value="" selected disabled>선택해 주세요</option>
+                <option value="서울특별시">서울특별시</option>
+                <option value="부산광역시">부산광역시</option>
+                <option value="대구광역시">대구광역시</option>
+                <option value="인천광역시">인천광역시</option>
+                <option value="광주광역시">광주광역시</option>
+                <option value="대전광역시">대전광역시</option>
+                <option value="울산광역시">울산광역시</option>
+                <option value="세종특별자치시">세종특별자치시</option>
+                <option value="경기도">경기도</option>
+                <option value="강원특별자치도">강원특별자치도</option>
+                <option value="충청북도">충청북도</option>
+                <option value="충청남도">충청남도</option>
+                <option value="전북특별자치도">전북특별자치도</option>
+                <option value="전라남도">전라남도</option>
+                <option value="경상북도">경상북도</option>
+                <option value="경상남도">경상남도</option>
+                <option value="제주특별자치도">제주특별자치도</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="p-sigungu">활동 가능 지역 (시·군·구) <span class="req" aria-hidden="true">*</span></label>
+              <input id="p-sigungu" name="region_sigungu" type="text" required placeholder="예: 수원시 영통구">
+            </div>
+          </div>
+          <div class="field">
+            <span class="field-label" id="p-activity-label">활동 가능 분야 <span class="req" aria-hidden="true">*</span></span>
+            <div class="choice-group" role="group" aria-labelledby="p-activity-label">
+              <label class="choice"><input type="checkbox" name="activity" value="정기 안부 확인"><span>정기 안부 확인</span></label>
+              <label class="choice"><input type="checkbox" name="activity" value="병원 동행 (반일·종일)"><span>병원 동행 (반일·종일)</span></label>
+              <label class="choice"><input type="checkbox" name="activity" value="응급 현장 출동"><span>응급 현장 출동</span></label>
+            </div>
+            <input type="hidden" id="p-activity" name="activity_fields" value="" aria-label="활동 가능 분야">
+            <p class="field-hint">가능한 분야를 모두 선택해 주세요.</p>
+          </div>
+          <div class="field">
+            <span class="field-label" id="p-credential-label">보유 경력·자격 <span class="req" aria-hidden="true">*</span></span>
+            <div class="choice-group" role="group" aria-labelledby="p-credential-label">
+              <label class="choice"><input type="checkbox" name="credential" value="간호조무사"><span>간호조무사</span></label>
+              <label class="choice"><input type="checkbox" name="credential" value="요양보호사"><span>요양보호사</span></label>
+              <label class="choice"><input type="checkbox" name="credential" value="사회복지사"><span>사회복지사</span></label>
+              <label class="choice"><input type="checkbox" name="credential" value="기타"><span>기타</span></label>
+            </div>
+            <input type="hidden" id="p-credential" name="credentials" value="" aria-label="보유 경력·자격">
+          </div>
+          <div class="field">
+            <label for="p-credential-other">그 밖의 경력·자격 <span class="opt">(선택)</span></label>
+            <input id="p-credential-other" name="credential_other" type="text" placeholder="예: 요양원 근무 경력, 운전 가능">
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="p-email">연락 이메일 <span class="req" aria-hidden="true">*</span></label>
+              <input id="p-email" name="email" type="email" autocomplete="email" inputmode="email" required placeholder="name@example.com">
+            </div>
+            <div class="field">
+              <label for="p-phone">연락처 <span class="req" aria-hidden="true">*</span></label>
+              <input id="p-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required placeholder="010-0000-0000">
+            </div>
+          </div>
+          <div class="field">
+            <label for="p-intro">간단한 자기소개 <span class="req" aria-hidden="true">*</span></label>
+            <textarea id="p-intro" name="intro" rows="4" required placeholder="활동 가능한 요일·시간대, 그동안의 돌봄·간호 경험, 하고 싶은 말씀을 자유롭게 적어 주세요."></textarea>
+          </div>
+          <div class="field field--consent">
+            <label class="consent" for="p-agree">
+              <input id="p-agree" name="agree" type="checkbox" required>
+              <span>개인정보 수집·이용(성함·기관명·활동 지역·분야·경력·이메일·연락처·자기소개)에 동의합니다. <span class="req" aria-hidden="true">*</span></span>
+            </label>
+            <input type="hidden" id="p-consent" name="privacy_consent" value="" aria-label="개인정보 수집·이용 동의">
+            <p class="consent-note">수집한 정보는 파트너 신청 접수와 상담에만 사용합니다. <a href="../privacy/">개인정보처리방침</a></p>
+          </div>
+          <button class="btn btn-primary btn-block" id="partnerSubmit" type="submit">파트너 신청하기</button>
+          <p class="form-status" id="partnerStatus" role="status" aria-live="polite"></p>
+          <p class="form-note">접수 후 담당자가 입력하신 이메일로 답장을 드립니다.</p>
+        </form>
+        <div class="form-success" id="partnerSuccess" hidden>
+          <span class="success-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+          </span>
+          <h3>파트너 신청이 접수되었습니다</h3>
+          <p id="partnerSuccessMsg">남겨 주신 이메일로 담당자가 곧 답장을 드리겠습니다. 감사합니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-top">
+    <div class="footer-brand">
+      <a class="brand footer-logo-link" href="../" aria-label="HyoWay 효웨이 처음으로">
+        <img class="footer-logo-img" src="../assets/img/logo-footer-light.png" alt="" width="725" height="213">
+        <em class="footer-logo-kr">효웨이</em>
+      </a>
+      <p>해외에 계신 자녀가 결제하고, 한국에 계신 부모님이 돌봄을 받는 월 구독 케어.</p>
+      <p class="footer-operator">HyoWay(효웨이) · 글로벌씨엔에스(Global CNS) 운영</p>
+      <p class="footer-business">대표 정주필 · 사업자등록번호 211-08-02448<br>서울특별시 서초구 강남대로 365, 1709호 (서초동)</p>
+    </div>
+    <div class="footer-links">
+      <a href="../#pricing">서비스·요금</a>
+      <a href="../#process">진행 방식</a>
+      <a href="../#trust">안심 원칙</a>
+      <a href="../#faq">자주 묻는 질문</a>
+      <a href="../blog/">블로그</a>
+      <a href="./">파트너 신청</a>
+      <a href="../privacy/">개인정보처리방침</a>
+    </div>
+    <div class="footer-contact">
+      <a class="footer-email" href="mailto:info@hyoway.com">info@hyoway.com</a>
+      <a class="btn btn-light" href="../#apply">상담 신청하기</a>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>© 2027 HyoWay. All rights reserved.</p>
+    <p>효(孝)의 길 — Your hands, back home.</p>
+  </div>
+</footer>
+
+<script src="../assets/js/intake.js"></script>
+<script src="../assets/js/site.js"></script>
+<script src="../assets/js/partner.js"></script>
+</body>
+</html>
