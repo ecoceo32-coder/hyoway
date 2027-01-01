@@ -1,5 +1,5 @@
 # HyoWay(효웨이) — 해외 자녀를 위한 한국 부모 정기 케어
-# 사이트: https://ecoceo32-coder.github.io/hyoway/
+# 사이트: https://hyoway.com/
 
 User-agent: *
 Allow: /
@@ -33,4 +33,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://ecoceo32-coder.github.io/hyoway/sitemap.xml
+Sitemap: https://hyoway.com/sitemap.xml

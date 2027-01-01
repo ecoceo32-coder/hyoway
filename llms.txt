@@ -1,7 +1,7 @@
 # HyoWay (효웨이)
 
 > 해외에 계신 자녀가 결제하고, 한국에 계신 부모님이 돌봄을 받는 월 구독 케어 서비스
-> 주소: https://ecoceo32-coder.github.io/hyoway/ · 이메일: info@hyoway.com
+> 주소: https://hyoway.com/ · 이메일: info@hyoway.com
 
 ## 한 줄 소개
 HyoWay(효웨이)는 재외동포 700만 시대, 해외에 사는 자녀를 위해 한국에 계신 부모님의 정기 안부 전화, 병원 예약 대행, 병원 동행, 응급 상황 현장 출동을 맡고 매회 사진·요약 리포트를 해외 자녀에게 보내 드리는 월 구독 케어 서비스입니다. 효(孝)의 길 — 해외에 있는 자녀의 손이 되어, 한국의 부모를 돌봅니다.
@@ -35,6 +35,6 @@ HyoWay(효웨이)는 재외동포 700만 시대, 해외에 사는 자녀를 위�
 - 65세 이상 1,024만 명, 전체의 20.0% (행정안전부, 2024년 기준)
 
 ## 주요 페이지
-- 메인: https://ecoceo32-coder.github.io/hyoway/
-- 개인정보처리방침: https://ecoceo32-coder.github.io/hyoway/privacy/
-- 사이트맵: https://ecoceo32-coder.github.io/hyoway/sitemap.xml
+- 메인: https://hyoway.com/
+- 개인정보처리방침: https://hyoway.com/privacy/
+- 사이트맵: https://hyoway.com/sitemap.xml
