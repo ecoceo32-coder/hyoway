@@ -768,6 +768,17 @@ button { font: inherit; cursor: pointer; }
   color: var(--muted);
   text-align: center;
 }
+.pricing-detail {
+  margin-top: 22px;
+  padding: 16px 22px;
+  background: var(--beige-soft);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  font-size: 0.9rem;
+  color: var(--muted);
+  line-height: 1.7;
+  text-align: center;
+}
 
 /* ---------- 진행 방식 · 서비스 이용 흐름 4단계 ---------- */
 .flow-steps {
@@ -1175,6 +1186,18 @@ button { font: inherit; cursor: pointer; }
 .trust-card--feature .trust-num { color: var(--clay); }
 .trust-card--feature h3 { color: var(--forest); font-size: 1.36rem; }
 .trust-card--feature p { color: var(--muted); }
+.trust-notice {
+  margin-top: 22px;
+  padding: 20px 26px;
+  border-radius: var(--radius);
+  border: 1px solid rgba(250, 247, 240, 0.22);
+  background: rgba(250, 247, 240, 0.06);
+  font-size: 0.93rem;
+  color: var(--ivory);
+  line-height: 1.7;
+}
+.trust-notice p { margin: 0; }
+.trust-notice strong { color: #F2D9A6; font-weight: 700; }
 
 /* ---------- FAQ ---------- */
 .faq-wrap {
@@ -1455,6 +1478,8 @@ button { font: inherit; cursor: pointer; }
 }
 .footer-business { color: #9FB2A9; font-size: 0.84rem; line-height: 1.65; }
 .footer-brand p.footer-business { margin-top: 10px; max-width: 460px; }
+.footer-brand p.footer-note { margin-top: 8px; max-width: 460px; color: #9FB2A9; font-size: 0.8rem; line-height: 1.6; }
+.footer-legal .footer-note { color: #9FB2A9; font-size: 0.8rem; line-height: 1.6; }
 .footer-legal {
   padding-top: 30px;
   padding-bottom: 30px;
